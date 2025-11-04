@@ -5,7 +5,7 @@ import Users from "./components/Users";
 function App() {
   return (
     <>
-      {/* <Posts/> */}
+      <Posts/>
       {/* <Users /> */}
     </>
   );
